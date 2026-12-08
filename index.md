@@ -1,3 +1,11 @@
 ---
-title: Welcome to my blog!
+title: 我的博客
 ---
+
+# 欢迎来到我的博客
+
+这是我在 GitHub Pages 上的第一篇页面，用 Markdown 写成。
+
+- 记录每天的学习
+- 分享读过的书
+- 写点技术笔记
